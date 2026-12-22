@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pasos</string>
+    <string name="hoy">Hoy</string>
+    <string name="activar">Activar pasos</string>
+    <string name="dar_permiso">Dar permiso</string>
+    <string name="agregar_widget">Agregar widget</string>
+    <string name="descripcion">Tus pasos de hoy</string>
+    <string name="falta_permiso">Necesito tu permiso para contar los pasos</string>
+    <string name="falta_play">No pude leer los pasos. Actualizá los Servicios de Google Play y volvé a abrir la app</string>
+</resources>

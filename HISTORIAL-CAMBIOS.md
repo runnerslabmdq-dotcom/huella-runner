@@ -12,6 +12,23 @@ el GAS es la versión más nueva.
 
 ---
 
+## 22/12/2026 10:24 — Nuevo: widget de pasos para Android
+
+El fundador pidió un widget 2x1, con fondo transparente, que muestre los
+pasos del día y se reinicie solo. Va en una carpeta aparte: no toca Huella
+Runner ni Profe-Runner, y **no se copia al GAS** (es una app Android).
+
+- **`widget-pasos/`** (nueva): mini app "Pasos" (Android 10 o más).
+  - Los pasos los cuenta Google Play Services con el sensor del celu, sin
+    cuenta ni Google Fit. No se guardan ni se mandan a ningún servidor.
+  - El widget muestra el número y una barra hacia la meta de 8.000. Se
+    refresca cada 30 minutos aprox., al tocarlo, y al cambiar el día.
+  - Se compila con `gradle assembleRelease` (el instalador no se sube al
+    repo). Está firmada con una clave de prueba: para pasar a una versión
+    nueva puede hacer falta desinstalar la anterior.
+
+---
+
 ## 27/10/2026 13:20 — Profe-Runner: primera pantalla real (Panel del profe)
 
 El fundador confirmó que `estebandragotto@gmail.com` es el profe

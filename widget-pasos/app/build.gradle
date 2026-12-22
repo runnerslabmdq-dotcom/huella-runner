@@ -1,0 +1,34 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.huellarunner.pasos'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'com.huellarunner.pasos'
+        minSdk 29 // Android 10
+        targetSdk 35
+        versionCode 1
+        versionName '1.0'
+    }
+    buildTypes {
+        release {
+            // Uso personal: se firma con la clave de prueba de Android.
+            // Para publicarla en Play Store hace falta una clave propia.
+            signingConfig signingConfigs.debug
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    testOptions { unitTests.includeAndroidResources = true }
+}
+
+dependencies {
+    implementation 'com.google.android.gms:play-services-fitness:21.3.0'
+    testImplementation 'junit:junit:4.13.2'
+    testImplementation 'org.robolectric:robolectric:4.14.1'
+}
